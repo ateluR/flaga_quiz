@@ -1,6 +1,8 @@
 package com.onaar.flaga_quiz;
 
 import android.os.Bundle;
+import android.view.View;
+import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -20,5 +22,17 @@ public class MainActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+    }
+
+    public void test(View view) {
+        Toast
+                    .makeText(MainActivity.this, "Sprawdzenie działanie aplikcaji",
+                Toast.LENGTH_SHORT)
+                .show();
+        view.setVisibility(View.INVISIBLE);
+    }
+
+    public void abrakadabra(View view) {
+        view.setVisibility(View.INVISIBLE);
     }
 }
